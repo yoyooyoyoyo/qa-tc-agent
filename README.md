@@ -5,6 +5,10 @@
 > 실무 프로젝트에서 회사 기획서, 실제 TC, 도메인 정책 내용을 제거하고 **구조만** 남긴 공개용 버전입니다.
 > `samples/`와 `docs/policies/feature/sample_coupon_policy.md`는 이 레포용으로 새로 만든 가상 데이터입니다.
 
+> **© 2026 CHOI. All rights reserved.**
+> 이 저장소의 코드·문서·설계(워크플로, 프롬프트, 스킬, 정책 구조 포함)는 채용 과정의 검토 목적으로만 열람할 수 있습니다.
+> 작성자의 서면 동의 없이 전부 또는 일부를 복제·수정·배포하거나 업무·서비스에 사용하는 것을 금합니다. 자세한 내용은 [저작권](#저작권) 절을 참고하세요.
+
 ## 한눈에 보기
 
 ```mermaid
@@ -272,3 +276,14 @@ tests/
 
 `docs/policies/global/*.md`와 `domain/domain_terms.md`는 항상, 나머지 `domain/`·`feature/` 문서는 첫 줄 `keywords:`가 기획서에 나올 때만 주입합니다.
 자세한 규칙: [`docs/policies/README.md`](docs/policies/README.md)
+
+---
+
+## 저작권
+
+© 2026 CHOI. All rights reserved.
+
+- 이 저장소에는 오픈소스 라이선스가 없으며, 모든 권리는 작성자에게 있습니다.
+- 채용 과정에서 내용을 **열람·검토**하는 것은 허용합니다.
+- 작성자의 서면 동의 없이 코드·문서·설계(워크플로, 프롬프트, 스킬·에이전트 정의, 정책 구조, 양식 처리 방식 포함)의 전부 또는 일부를 복제·수정·배포하거나, 업무·서비스·내부 도구에 사용하는 것을 금합니다.
+- 사용을 원하시면 GitHub([@yoyooyoyoyo](https://github.com/yoyooyoyoyo))로 연락해 주세요.
