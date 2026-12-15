@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+data/inputs/
+data/outputs/
+~$*.xlsx
+.pytest_cache/
+.claude/settings.local.json
+
+# 데스크톱 앱이 대화 결과 파일을 자동 저장하는 폴더 (회사 자료가 섞일 수 있음)
+Claude outputs/
